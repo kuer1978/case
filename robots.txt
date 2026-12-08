@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://case.likeh2.com/sitemap.xml
